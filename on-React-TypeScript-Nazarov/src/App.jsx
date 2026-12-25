@@ -1,11 +1,17 @@
-import './App.css'
+import "./App.css";
+import Header from "./components/Header";
+import Posts from "./components/Posts";
 
 function App() {
   return (
-    <h1>
-      Hello
-    </h1>
-  )
+    <div className="app">
+      <Header />
+
+      <main className="main">
+        <Posts />
+      </main>
+    </div>
+  );
 }
 
-export default App
+export default App;
